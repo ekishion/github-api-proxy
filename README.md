@@ -2,7 +2,7 @@
 
 This Cloudflare Worker proxies requests to the GitHub API to improve connectivity.
 
-> **Note**: This directory allows you to manually deploy and customize the worker. If you prefer a **One-Click Deploy** experience, use the button in the [documentation](https://moire.blog/advanced/api-proxy), which uses the dedicated [github-api-proxy](https://github.com/moirelog/github-api-proxy) repository.
+> **Note**: This directory allows you to manually deploy and customize the worker. If you prefer a **One-Click Deploy** experience, use the button in the [documentation](https://docs.moire.blog/advanced/api-proxy), which uses the dedicated [github-api-proxy](https://github.com/moirelog/github-api-proxy) repository.
 
 ## Deployment
 
